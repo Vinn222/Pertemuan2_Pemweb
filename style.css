@@ -40,3 +40,56 @@ header a:hover {
     cursor: pointer;
 }
 
+.main {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 80px;
+    background: #F5F3FF;
+    gap: 50px;
+}
+
+.bagianKiri {
+    flex: 1;
+    text-align: left;
+}
+
+.bagianKanan {
+    flex: 2;
+    display: flex;
+}
+
+.poto {
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+.ucapan {
+    font-size: 25px;
+    color: #6c3afc;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.nama {
+    font-size: 35px;
+    color: black;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.npm {
+    font-size: 25px;
+    color: black;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.penjelasan {
+    font-size: 15px;
+    color: black;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
