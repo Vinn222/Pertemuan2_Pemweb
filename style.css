@@ -93,8 +93,19 @@ header a:hover {
     line-height: 1.6;
 }
 
-.call {
-    font-size: 15px;
-    color: black;
-    line-height: 1.6;
+.IG {
+    width: 30px;
+    height: 30px;
+    border-radius: 20px;
+    margin-right: 5px;
+}
+
+.WA {
+    width: 30px;
+    height: 30px;
+    border-radius: 20px;
+}
+
+.bagianKiri a {
+    text-decoration: none;
 }
