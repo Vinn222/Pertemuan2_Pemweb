@@ -65,7 +65,8 @@ header a:hover {
     width: 300px;
     height: 300px;
     border-radius: 20px;
-    box-shadow: 0px 4px 5px grey;
+    box-shadow: 0px 10px 10px grey;
+    object-fit: cover;
 }
 
 .ucapan {
@@ -82,8 +83,8 @@ header a:hover {
     font-weight: bold;
 }
 
-.npm {
-    font-size: 25px;
+.deskripsi {
+    font-size: 20px;
     color: black;
     margin-bottom: 20px;
     font-weight: 600;
